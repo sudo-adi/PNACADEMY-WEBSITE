@@ -8,7 +8,8 @@ import {
   Info as InfoIcon,
   Scale,
   School,
-  NotepadText
+  NotepadText,
+  ScanEye
 } from "lucide-react";
 
 // Define the types for menu items and links
@@ -71,6 +72,10 @@ export const NAV_LINKS: NavLink[] = [
     //   title: "Features",
     //   href: "/features",
     // },
+    {
+      title: "Digital Evaluation",
+      href: "/services/digital-evaluation-software",
+    },
     {
       title: "Clients",
       href: "/clients",
